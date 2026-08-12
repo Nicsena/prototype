@@ -1,0 +1,14 @@
+@server_host = 127.0.0.1
+@server_port = 3000
+
+GET http://{{server_host}}:{{server_port}}/
+
+
+###
+
+POST http://{{server_host}}:{{server_port}}/post
+Content-Type: application/json
+
+{
+    "message": "Test Send"
+}

@@ -1,0 +1,45 @@
+{
+  "name": "prototype",
+  "version": "0.0.0-prototype",
+  "description": "",
+  "license": "ISC",
+  "author": "nicsena",
+  "type": "module",
+  "private": true,
+  "main": "src/server.ts",
+  "scripts": {
+    "start": "tsx src/server.ts",
+    "start:Bun": "bun run src/server.ts",
+    "dev": "nodemon",
+    "dev:Bun": "bun run --hot src/server.ts",
+    "clean": "rimraf dist",
+    "build": "npm run clean && tsc --build",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "drizzle-kit migrate",
+    "db:push": "drizzle-kit push",
+    "db:studio": "drizzle-kit studio"
+  },
+  "dependencies": {
+    "@libsql/client": "^0.17.4",
+    "axios": "^1.19.0",
+    "body-parser": "^2.3.0",
+    "chalk": "^6.0.0",
+    "dotenv": "^17.4.2",
+    "drizzle-orm": "^1.0.0-rc.5-ab785fc",
+    "ejs": "^6.0.1",
+    "express": "^5.2.1",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.3.14",
+    "@types/chalk": "^0.4.31",
+    "@types/ejs": "^3.1.5",
+    "@types/express": "^5.0.6",
+    "@types/node": "^22.20.1",
+    "drizzle-kit": "^1.0.0-rc.5-ab785fc",
+    "nodemon": "^3.1.14",
+    "rimraf": "^6.1.3",
+    "tsx": "^4.23.12",
+    "typescript": "^7.0.2"
+  }
+}

@@ -1,0 +1,7 @@
+{
+    "watch": ["src"],
+    "ignore": ["node_modules"],
+    "ext": "js,ts,json",
+    "exec": "tsx ./src/server.ts",
+    "delay": 2000
+}
